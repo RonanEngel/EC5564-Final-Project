@@ -1,6 +1,6 @@
 
 # Large local files already in dataset/
-dataset/
+dataset/**
 shadowrealm/
 
 
