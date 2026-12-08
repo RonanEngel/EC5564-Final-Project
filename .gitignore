@@ -1,0 +1,10 @@
+
+# Large local files already in dataset/
+dataset/
+shadowrealm/
+
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+*.tmp
